@@ -1,0 +1,14 @@
+{
+  "Age": 34, "DailyRate": 800, "DistanceFromHome": 12, "Education": 3,
+  "EnvironmentSatisfaction": 2, "HourlyRate": 65, "JobInvolvement": 3,
+  "JobLevel": 2, "JobSatisfaction": 2, "MonthlyIncome": 5500,
+  "MonthlyRate": 15000, "NumCompaniesWorked": 2, "PercentSalaryHike": 14,
+  "PerformanceRating": 3, "RelationshipSatisfaction": 3,
+  "StockOptionLevel": 0, "TotalWorkingYears": 8, "TrainingTimesLastYear": 2,
+  "WorkLifeBalance": 2, "YearsAtCompany": 3, "YearsInCurrentRole": 2,
+  "YearsSinceLastPromotion": 1, "YearsWithCurrManager": 2,
+  "BusinessTravel": "Travel_Rarely", "Department": "Research & Development",
+  "EducationField": "Life Sciences", "Gender": "Male",
+  "JobRole": "Laboratory Technician", "MaritalStatus": "Single",
+  "OverTime": "Yes"
+}
